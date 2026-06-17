@@ -1,0 +1,237 @@
+/* ===== CONTATO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --rosa: #e8b4b8;
+  --rosa-esc: #c9848a;
+  --bege: #f5ede6;
+  --bege-esc: #e8d8cc;
+  --marrom: #7a5c52;
+  --branco: #ffffff;
+  --texto: #4a3530;
+  --gold: #c9a96e;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: var(--branco);
+  border-bottom: 1px solid var(--bege-esc);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+}
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo-link:hover {
+  transform: scale(1.05);
+}
+
+.bg-video {
+  width: 200px; 
+  height: auto;
+  display: block;
+  object-fit: contain;
+  max-width: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--texto);
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--rosa-esc);
+}
+
+/* ===== CONTATO ===== */
+.contato {
+  background: linear-gradient(180deg, var(--branco), var(--bege));
+  padding: 90px 24px;
+  text-align: center;
+}
+
+.contato-box {
+  max-width: 700px;
+  margin: 48px auto 0;
+  background: var(--branco);
+  border-radius: 28px;
+  padding: 50px 40px;
+  border: 1px solid var(--bege-esc);
+  box-shadow: 0 18px 40px rgba(122, 92, 82, 0.08);
+  animation: subir 0.8s ease;
+}
+
+/* ===== FORMULÁRIO ===== */
+.form-group {
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--marrom);
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--bege-esc);
+  border-radius: 16px;
+  background-color: #fff;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  color: var(--texto);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--rosa-esc);
+  box-shadow: 0 0 12px rgba(201, 132, 138, 0.15);
+}
+
+.form-group textarea {
+  height: 140px;
+  resize: vertical;
+}
+
+/* ===== BOTÃO ===== */
+.btn {
+  width: 100%;
+  background: linear-gradient(135deg, var(--rosa), var(--rosa-esc));
+  color: white;
+  padding: 16px;
+  border-radius: 50px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(201, 132, 138, 0.25);
+}
+
+/* ===== LINKS DE CONTATO ===== */
+.contato-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.contato-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--marrom);
+  font-size: 0.95rem;
+  padding: 12px 20px;
+  border-radius: 50px;
+  background: var(--bege);
+  transition: all 0.3s ease;
+}
+
+.contato-link:hover {
+  background: var(--rosa);
+  color: white;
+  transform: translateY(-3px);
+  
+}
+
+.contato-link .ic {
+  font-size: 1.3rem;
+}
+.icone-instagram {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+ .rodape{
+    background-color: #ffffff;
+    border-top: 1px solid #ddd;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.conteudo-rodape{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-faculdade{
+    width: 120px;
+    height: auto;
+}
+
+.rodape p{
+    margin: 0;
+    color: #333;
+    font-size: 14px;
+}
+
+
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
